@@ -1,0 +1,25 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+}
+h1{
+    font-family: fantasy;
+    color: red;
+    text-align: center;
+    padding: 30px 0px;
+}
+img{
+    float: left;
+}
+.container{
+    position: absolute;
+    width: 50%;
+    left: 5%;
+}
+.container span{
+    vertical-align: middle;
+    color: white;
+    font-family: fantasy;
+
+}
